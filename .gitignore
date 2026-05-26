@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# Obsidian per-user state (keep config shared, ignore local UI state)
+.obsidian/workspace
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+
+# Trash
+.trash/
+
+# Editor
+.vscode/
+.idea/
